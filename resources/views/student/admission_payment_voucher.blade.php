@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+    .container {
+        width: 100%;
+    }
+
+    .column {
+        float: left;
+        width: 30.00%;
+        margin: 10px;
+        font-size: 12px;
+    }
+
+    .vertical {
+        border-left: 3px dotted black;
+        height: 600px;
+        position: absolute;
+        left: 32%;
+    }
+
+    .vertical2 {
+        border-left: 3px dotted black;
+        height: 600px;
+        position: absolute;
+        left: 64%;
+    }
+
+    .clear {
+        clear: both;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="column">
+            <div>
+                <div class="col-sm-9">
+                    <p style="text-align: center"><b>Jahangirnagar University</b></p>
+                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center">
+                        Agrani Bank Limited, Jahangirnagar University Branch <br />
+                        Account Name: MAPW-English <br />
+                        Online Account Number: 0200017035660
+                    </p>
+                </div>
+                <table style="width: 100%; text-align: left; border: none">
+                    <tbody>
+                        <tr>
+                            <td colspan="2">Student Name: <b>{{$student->user->name}}</b></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Student ID: <b>{{$student->st_roll}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Batch: <b>{{$student->semester->batch}}</b></td>
+                            <td>Mobile: <b>{{$student->st_mobile}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Semester</td>
+                            <td><b>{{$student->first()->semester->sem_name}},
+                                    {{$student->first()->semester->sem_year}}</b></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <div class="col-sm-12">
+                    <table style="border: 1px solid black;border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Purpose</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Taka</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Ps</b>
+                                </td>
+                            </tr>
+                            @foreach($admission as $value)
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->fee->f_title}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->tr_payble}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">00
+                                </td>
+                            </tr>
+                            @endforeach
+
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>Total Payable Amount</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$admission_pay->payble}}</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>00</b>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid black;">Total Payable Amount in words:</td>
+                                <td colspan="2" style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$amountInWords}}</b>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+            <div>
+                <hr />
+                <table width="100%">
+                    <tbody>
+                        <tr>
+                            <td><b>Student</b>
+                            </td>
+                            <td><b>Cashier</b>
+                            </td>
+                            <td><b>Officer</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p></p>
+                <p style="text-align: center;"><b>Student Copy</b></p>
+            </div>
+        </div>
+
+        <div class="vertical"></div>
+        <div class="column">
+            <div>
+                <div class="col-sm-12">
+                    <p style="text-align: center"><b>Jahangirnagar University</b></p>
+                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center">
+                        Agrani Bank Limited, Jahangirnagar University Branch <br />
+                        Account Name: MAPW-English <br />
+                        Online Account Number: 0200017035660
+                    </p>
+                </div>
+                <table style="width: 100%; text-align: left; border: none">
+                    <tbody>
+                        <tr>
+                            <td colspan="2">Student Name: <b>{{$student->user->name}}</b></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Student ID: <b>{{$student->st_roll}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Batch: <b>{{$student->semester->batch}}</b></td>
+                            <td>Mobile: <b>{{$student->st_mobile}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Semester</td>
+                            <td><b>{{$student->first()->semester->sem_name}},
+                                    {{$student->first()->semester->sem_year}}</b></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <div class="col-sm-12">
+                    <table style="border: 1px solid black;border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Purpose</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Taka</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Ps</b>
+                                </td>
+                            </tr>
+                            @foreach($admission as $value)
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->fee->f_title}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->tr_payble}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">00
+                                </td>
+                            </tr>
+                            @endforeach
+
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>Total Payable Amount</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$admission_pay->payble}}</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>00</b>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid black;">Total Payable Amount in words:</td>
+                                <td colspan="2" style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$amountInWords}}</b>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+            <div>
+                <hr />
+                <table width="100%">
+                    <tbody>
+                        <tr>
+                            <td><b>Student</b>
+                            </td>
+                            <td><b>Cashier</b>
+                            </td>
+                            <td><b>Officer</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p></p>
+                <p style="text-align: center;"><b>Office Copy</b></p>
+            </div>
+        </div>
+        <div class="vertical2"></div>
+        <div class="column">
+            <div>
+                <div class="col-sm-12">
+                    <p style="text-align: center"><b>Jahangirnagar University</b></p>
+                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center">
+                        Agrani Bank Limited, Jahangirnagar University Branch <br />
+                        Account Name: MAPW-English <br />
+                        Online Account Number: 0200017035660
+                    </p>
+                </div>
+                <table style="width: 100%; text-align: left; border: none">
+                    <tbody>
+                        <tr>
+                            <td colspan="2">Student Name: <b>{{$student->user->name}}</b></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Student ID: <b>{{$student->st_roll}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Batch: <b>{{$student->semester->batch}}</b></td>
+                            <td>Mobile: <b>{{$student->st_mobile}}</b></td>
+                        </tr>
+                        <tr>
+                            <td>Semester</td>
+                            <td><b>{{$student->first()->semester->sem_name}},
+                                    {{$student->first()->semester->sem_year}}</b></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <div class="col-sm-12">
+                    <table style="border: 1px solid black;border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Purpose</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Taka</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>Ps</b>
+                                </td>
+                            </tr>
+                            @foreach($admission as $value)
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->fee->f_title}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">{{$value->tr_payble}}
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">00
+                                </td>
+                            </tr>
+                            @endforeach
+
+                            <tr>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>Total Payable Amount</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$admission_pay->payble}}</b>
+                                </td>
+                                <td style="border: 1px solid black;border-collapse: collapse;"><b>00</b>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid black;">Total Payable Amount in words:</td>
+                                <td colspan="2" style="border: 1px solid black;border-collapse: collapse;">
+                                    <b>{{$amountInWords}}</b>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p></p>
+            <p></p>
+            <p></p>
+            <p></p>
+            <div>
+                <hr />
+                <table width="100%">
+                    <tbody>
+                        <tr>
+                            <td><b>Student</b>
+                            </td>
+                            <td><b>Cashier</b>
+                            </td>
+                            <td><b>Officer</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p></p>
+                <p style="text-align: center;"><b>Bank Copy</b></p>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+</body>
+
+</html>
