@@ -204,7 +204,7 @@
         <tr>
             <td colspan="5" style="text-align:center;">CGPA
                 @if($nc_course)
-                (Except the Non-Credit Course MAPWNC01)
+                (Except the Non-Credit Course WMSCIENC01)
                 @endif
             </td>
             <td style="text-align:right;">{{$grade_point}}</td>

@@ -43,7 +43,7 @@
                     <p style="text-align: center"><b>{{$institute->program_short_name}} Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: Weekend Program Department of English<br />
+                        Account Name: Weekend Program Department of Chemistry<br />
                         <b>Online Account Number: 0200015847985</b>
                     </p>
                 </div>
@@ -163,7 +163,7 @@
                     <p style="text-align: center"><b>{{$institute->program_short_name}} Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: Weekend Program Department of English<br />
+                        Account Name: Weekend Program Department of Chemistry<br />
                         <b>Online Account Number: 0200015847985</b>
                     </p>
                 </div>
@@ -281,7 +281,7 @@
                     <p style="text-align: center"><b>{{$institute->program_short_name}} Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: Weekend Program Department of English<br />
+                        Account Name: Weekend Program Department of Chemistry<br />
                         <b>Online Account Number: 0200015847985</b>
                     </p>
                 </div>

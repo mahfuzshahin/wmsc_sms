@@ -1,5 +1,5 @@
 @extends('layouts.authLayout')
-@section('title', 'MAPW')
+@section('title', 'WMSCIE')
 @section('content')
 
 <!-- Log In page -->
@@ -16,8 +16,8 @@
                             <!--end auth-logo-box-->
 
                             <div class="text-center auth-logo-text">
-                                <h4 class="mt-0 mb-3 mt-5">Let's Get Started MAPW</h4>
-                                <p class="text-muted mb-0">Sign in to continue to MAPW.</p>
+                                <h4 class="mt-0 mb-3 mt-5">Let's Get Started WMSCIE</h4>
+                                <p class="text-muted mb-0">Sign in to continue to WMSCIE.</p>
                             </div>
                             <!--end auth-logo-text-->
 

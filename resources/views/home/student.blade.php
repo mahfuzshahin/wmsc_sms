@@ -25,7 +25,7 @@
     <!-- end page title end breadcrumb -->
     <!--end row-->
     <div class="row">
-        <div class="col-12">
+        <div class="col-md-12">
             <div class="card">
                 <div class="card-body  met-pro-bg">
                     <div class="met-profile">
@@ -57,7 +57,7 @@
 
                                     <li class="mt-2 text-dark"><i
                                             class="dripicons-dots-3 text-info font-18 mt-2 mr-2"></i> <b>Program</b>
-                                        : MAPW</li>
+                                        : WMSCIE</li>
                                     <li class="mt-2 text-dark"><i
                                             class="dripicons-dots-3 text-info font-18 mt-2 mr-2"></i> <b>Department</b>
                                         : English</li>
@@ -111,7 +111,7 @@
     </div>
     <!--end row-->
     <div class="row">
-        <div class="col-12">
+        <div class="col-md-12">
             <div class="tab-content detail-list" id="pills-tabContent">
                 <div class="tab-pane fade show active" id="general_detail">
                     <div class="row">
@@ -119,65 +119,68 @@
                             <div class="card">
                                 <div class="card-body">
                                     <h4 class="header-title mt-0 mb-3">Enrolled Course</h4>
-                                    <table id="datatable" class="table table-bordered dt-responsive nowrap"
-                                        style="border-collapse: collapse; border-spacing: 0; width: 100%;">
-                                        <thead>
-                                            <tr>
-                                                <th>SL No.</th>
-                                                <th>Course</th>
-                                                <th>Teacher</th>
-                                                <th>Time</th>
-                                                <th>Section</th>
-                                                <th>course Outline</th>
-                                                <th>Semester</th>
-                                                <th>Attendance</th>
-                                                <th>Teaching Evaluation</th>
-                                                <th>Status</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            @foreach($enrolls as $key=>$data)
-                                            <tr>
-                                                <td>{{++$key}}</td>
-                                                <td>{{$data->offer->course->c_no ?? ''}}</td>
-                                                <td>{{$data->offer->teacher->user->name}}</td>
-                                                <td>{{$data->offer->o_day}} {{$data->offer->o_time}}</td>
-                                                <td>{{$data->offer->section}}</td>
-                                                <td>
-                                                    @if($data->offer->course_outline != NULL)
-                                                    <a href="{{url('/course_outline',$data->offer->course_outline)}}"
-                                                        class="btn btn-gradient-primary" target="_blank">Download</a>
-                                                    @else
-                                                    Not Uploaded
-                                                    @endif
-                                                </td>
+                                    <div class="table-responsive">
+                                        <table id="datatable" class="table table-bordered dt-responsive nowrap"
+                                            style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+                                            <thead>
+                                                <tr>
+                                                    <th>SL No.</th>
+                                                    <th>Course</th>
+                                                    <th>Teacher</th>
+                                                    <th>Time</th>
+                                                    <th>Section</th>
+                                                    <th>course Outline</th>
+                                                    <th>Semester</th>
+                                                    <th>Attendance</th>
+                                                    <th>Teaching Evaluation</th>
+                                                    <th>Status</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                @foreach($enrolls as $key=>$data)
+                                                <tr>
+                                                    <td>{{++$key}}</td>
+                                                    <td>{{$data->offer->course->c_no ?? ''}}</td>
+                                                    <td>{{$data->offer->teacher->user->name}}</td>
+                                                    <td>{{$data->offer->o_day}} {{$data->offer->o_time}}</td>
+                                                    <td>{{$data->offer->section}}</td>
+                                                    <td>
+                                                        @if($data->offer->course_outline != NULL)
+                                                        <a href="{{url('/course_outline',$data->offer->course_outline)}}"
+                                                            class="btn btn-gradient-primary"
+                                                            target="_blank">Download</a>
+                                                        @else
+                                                        Not Uploaded
+                                                        @endif
+                                                    </td>
 
-                                                <td>{{$data->offer->semester->sem_name}}
-                                                    {{$data->offer->semester->sem_year}}</td>
-                                                <td>
-                                                    <a href="{{route('view.attendance',[$data->offer->id, $data->id])}}"
-                                                        class="btn btn-gradient-primary">View</a>
-                                                </td>
-                                                <td>
+                                                    <td>{{$data->offer->semester->sem_name}}
+                                                        {{$data->offer->semester->sem_year}}</td>
+                                                    <td>
+                                                        <a href="{{route('view.attendance',[$data->offer->id, $data->id])}}"
+                                                            class="btn btn-gradient-primary">View</a>
+                                                    </td>
+                                                    <td>
 
-                                                    @if($data->offer->semester->is_enable_teaching_evaluation == 0)
-                                                    <span class="badge badge-danger">Not Enable</span>
-                                                    @else
-                                                    @if($data->teaching_evaluation)
-                                                    Submitted
-                                                    @else
-                                                    <a href="{{route('teaching.evaluation',$data->id)}}"
-                                                        class="btn btn-gradient-danger">Not
-                                                        Submitted</a>
-                                                    @endif
-                                                    @endif
+                                                        @if($data->offer->semester->is_enable_teaching_evaluation == 0)
+                                                        <span class="badge badge-danger">Not Enable</span>
+                                                        @else
+                                                        @if($data->teaching_evaluation)
+                                                        Submitted
+                                                        @else
+                                                        <a href="{{route('teaching.evaluation',$data->id)}}"
+                                                            class="btn btn-gradient-danger">Not
+                                                            Submitted</a>
+                                                        @endif
+                                                        @endif
 
-                                                </td>
-                                                <td>{{$data->en_status}}</td>
-                                            </tr>
-                                            @endforeach
-                                        </tbody>
-                                    </table>
+                                                    </td>
+                                                    <td>{{$data->en_status}}</td>
+                                                </tr>
+                                                @endforeach
+                                            </tbody>
+                                        </table>
+                                    </div>
                                 </div>
                                 <!--end card-body-->
                             </div>
@@ -191,8 +194,6 @@
                 <div class="tab-pane fade" id="activity_detail">
                     <div class="row">
                         <div class="col-lg-12 col-xl-9 mx-auto">
-
-
                             <div class="card">
                                 <div class="card-body">
                                     <h4 class="header-title mt-0 mb-3">Payment</h4>

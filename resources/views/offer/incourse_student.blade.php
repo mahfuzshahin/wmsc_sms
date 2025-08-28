@@ -29,7 +29,7 @@
                 <div class="card-body">
                     <h4 class="mt-0 header-title">Department of Statistics </h4>
                     <h4 class="mt-0 header-title">Jahangirnagar University</h4>
-                    <h4 class="mt-0 header-title">Weekend Masters in Applied Statistics and Data Science (MAPW) </h4>
+                    <h4 class="mt-0 header-title">Weekend Masters in Applied Statistics and Data Science (WMSCIE) </h4>
                     <h4 class="mt-0 header-title">Incourse Marks</h4>
 
                     <div class="table-responsive">

@@ -40,10 +40,10 @@
             <div>
                 <div class="col-sm-9">
                     <p style="text-align: center"><b>Jahangirnagar University</b></p>
-                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center"><b>WMSCIE Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: MAPW-English <br />
+                        Account Name: WMSCIE-English <br />
                         Online Account Number: 0200017035660
                     </p>
                 </div>
@@ -138,10 +138,10 @@
             <div>
                 <div class="col-sm-12">
                     <p style="text-align: center"><b>Jahangirnagar University</b></p>
-                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center"><b>WMSCIE Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: MAPW-English <br />
+                        Account Name: WMSCIE-English <br />
                         Online Account Number: 0200017035660
                     </p>
                 </div>
@@ -235,10 +235,10 @@
             <div>
                 <div class="col-sm-12">
                     <p style="text-align: center"><b>Jahangirnagar University</b></p>
-                    <p style="text-align: center"><b>MAPW Program</b></p>
+                    <p style="text-align: center"><b>WMSCIE Program</b></p>
                     <p style="text-align: center">
                         Agrani Bank Limited, Jahangirnagar University Branch <br />
-                        Account Name: MAPW-English <br />
+                        Account Name: WMSCIE-English <br />
                         Online Account Number: 0200017035660
                     </p>
                 </div>

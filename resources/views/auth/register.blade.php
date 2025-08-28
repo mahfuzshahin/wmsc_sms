@@ -1,5 +1,5 @@
 @extends('layouts.authLayout')
-@section('title', 'MAPW')
+@section('title', 'WMSCIE')
 @section('content')
   <!-- Log In page -->
         <div class="container">
@@ -15,7 +15,7 @@
                                     
                                     <div class="text-center auth-logo-text">
                                         <h4 class="mt-0 mb-3 mt-5">Not Found</h4>
-                                        <p class="text-muted mb-0">MAPW</p>  
+                                        <p class="text-muted mb-0">WMSCIE</p>  
                                     </div> <!--end auth-logo-text-->  
     
                                     <!-- <form class="form-horizontal auth-form my-4" method="POST" action="{{ route('register') }}">
